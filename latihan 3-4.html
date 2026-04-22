@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JADWAL MAPEL</title>
+    <style>
+        /* warna dan ukuran bisa di sesuaikan sendiri */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color:navajowhite ;
+        }
+
+
+        table,
+        th,
+        td {
+            border: 2px solid black;
+            border-collapse: separate;
+            text-align: center;
+            padding: 8px;
+            border-spacing: 5px;
+        }
+
+
+
+
+        table {
+            margin-top: 100px;
+            width: 80%;
+            background-color:ivory ;
+        }
+
+
+
+
+        th,
+        td {
+            background-color:peachpuff ;
+        }
+
+
+
+
+        caption {
+            font-size: 30px;
+            /* font-family: ; */
+            font-weight: 900;
+            color: darkgoldenrod;
+        }
+    </style>
+</head>
+
+
+<body>
+    <table>
+        <caption>Class Schedule</caption>
+
+
+        <!-- HEADER -->
+         <tr>
+            <th rowspan="3">DAY</th>
+            <th colspan="3">SEMINAR</th>
+         </tr>
+         <tr>
+            <th colspan="2">SCHEDULE</th>
+            <th rowspan="2">TOPIC</th>
+         </tr>
+         <tr>
+            <th>Begin</th>
+            <th>End</th>
+         </tr>
+        <!-- Day, Seminar, Schedule (Begin, End), Topic -->
+
+
+
+
+        <!-- CONTENT DAY -->
+         <tr>
+            <th rowspan="6">Monday</th>
+            <th>7:30 AM</th>
+            <th>8:10 AM</th>
+            <th>Science</th>
+         </tr>
+         <tr>
+            <th>8:10 AM</th>
+            <th>10:10 AM</th>
+            <th>Math</th>
+         </tr>
+         <tr>
+            <th colspan="3" style="background-color: sandybrown;">Break</th>
+         </tr>
+         <tr>
+            <th>10:30 AM</th>
+            <th>11:50 AM</th>
+            <th>Math</th>
+         </tr>
+         <tr>
+            <th colspan="3" style="background-color: sandybrown;">Lunch</th>
+         </tr>
+         <tr>
+            <th>11:50 AM</th>
+            <th>14:00 PM</th>
+            <th>Social Studies</th>
+         </tr>
+         <tr>
+         <th rowspan="6">Tuesday</th>
+            <th>7:30 AM</th>
+            <th>8:10 AM</th>
+            <th>Civics</th>
+         </tr>
+         <tr>
+            <th>8:10 AM</th>
+            <th>10:10 AM</th>
+            <th>Sports</th>
+         </tr>
+         <tr>
+            <th colspan="3" style="background-color: sandybrown">Break</th>
+         </tr>
+         <tr>
+            <th>10:30 AM</th>
+            <th>11:50 AM</th>
+            <th>Sports</th>
+         </tr>
+         <tr>
+            <th colspan="3" style="background-color: sandybrown">Lunch</th>
+         </tr>
+         <tr>
+            <th>11:50 AM</th>
+            <th>14:00 PM</th>
+            <th>Computer</th>
+         </tr>
+        <!-- Jadwal Senin-Jumat beserta waktu dan Mapelnya -->
+
+
+    </table>
+
+
+</body>
+</html>
